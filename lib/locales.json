@@ -1,0 +1,13 @@
+[
+  {
+    "code": "en-US",
+    "name": "English (United States)",
+    "default": true,
+    "fallbackCode": null,
+    "sys": {
+      "id": "fallback-en-US",
+      "type": "Locale",
+      "version": 1
+    }
+  }
+]
